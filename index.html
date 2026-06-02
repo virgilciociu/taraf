@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taraf — Muzică Populară Românească</title>
+  <meta name="description" content="Formație de muzică populară românească în curs de formare. Se caută Acordeonist, Baterist și Cântăreață. Repetiții în studio privat, zona NN5." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="site-header fade-in">
+    <h1 class="site-title">Taraf</h1>
+    <p class="site-subtitle">Muzică Populară Românească</p>
+    <div class="header-rule">
+      <div class="rule-line"></div>
+      <span class="rule-diamond">✦ ✦ ✦</span>
+      <div class="rule-line rev"></div>
+    </div>
+  </header>
+
+  <!-- PHOTO + HOTSPOTS -->
+  <div class="fade-in">
+    <div class="photo-wrap">
+      <img src="image/taraf.png" alt="Formație muzică populară românească" />
+      <div class="photo-overlay"></div>
+
+      <!-- Chitară bass — stânga -->
+      <button class="photo-hotspot hotspot-bass" aria-label="Chitară bass">
+        <span class="hotspot-tooltip">🎸 Chitară bass — Adrian</span>
+      </button>
+
+      <!-- Baterie — centru-stânga -->
+      <button class="photo-hotspot hotspot-drums" aria-label="Se caută baterist">
+        <span class="hotspot-tooltip">🥁 aici esti tu!</span>
+      </button>
+
+      <!-- Cântăreață — centru -->
+      <button class="photo-hotspot hotspot-singer" aria-label="Se caută cântăreață">
+        <span class="hotspot-tooltip">🎤 aici esti tu!</span>
+      </button>
+
+      <!-- Acordeon — dreapta -->
+      <button class="photo-hotspot hotspot-accordion" aria-label="Se caută acordeonist">
+        <span class="hotspot-tooltip">🪗 Se caută acordeonist!</span>
+      </button>
+    </div>
+
+    <!-- STRIP INSTRUMENTE -->
+    <div class="instruments-row">
+      <div class="instr-cell">
+        <span class="instr-icon">🎸</span>
+        <span class="instr-name">Chitară Bass</span>
+        <span class="instr-status occupied">Adrian</span>
+      </div>
+      <div class="instr-cell">
+        <span class="instr-icon">🥁</span>
+        <span class="instr-name">Baterie</span>
+        <span class="instr-status vacant">Poti fi tu</span>
+      </div>
+      <div class="instr-cell">
+        <span class="instr-icon">🎤</span>
+        <span class="instr-name">Cântăreață</span>
+        <span class="instr-status vacant">Poti fi tu</span>
+      </div>
+      <div class="instr-cell">
+        <span class="instr-icon">🪗</span>
+        <span class="instr-name">Acordeon</span>
+        <span class="instr-status vacant">Poti fi tu</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEXT PANEL — tot mesajul într-o singură secțiune -->
+  <div class="text-panel fade-in">
+    <div class="text-panel-title">Despre noi &amp; Ce căutăm</div>
+
+    <div class="text-body">
+
+      <p>
+        Cânt la <strong>chitară bass</strong> și am studiat muzica la
+        <strong>Școala de Muzică din Sibiu (1982)</strong>. Locuiesc în zona
+        <strong>NN5</strong>, unde am amenajat acasă un <em>studio mic de repetiție</em>,
+        disponibil oricând pentru membrii formației — fără niciun cost.
+      </p>
+
+      <p>
+        Formăm o formație serioasă de <strong>muzică populară românească autentică</strong> —
+        melodii de petrecere, nunți, aniversări și evenimente culturale.
+        Căutăm muzicieni cu drag de tradiție, punctuali și cu experiență.
+      </p>
+
+      <div class="panel-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+      <p><strong>Cine căutăm:</strong></p>
+      <ul class="inner-list">
+        <li><strong>Acordeonist</strong> — experiență în muzică populară, disponibil pentru repetiții și evenimente</li>
+        <li><strong>Baterist</strong> — ritm solid, feeling pentru muzică tradițională, serios și punctual</li>
+        <li><strong>Cântăreață</strong> — voce caldă, repertoriu popular, prezentabilă și cu experiență în scenă</li>
+      </ul>
+
+      <div class="panel-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+      <p><strong>Ce ofer membrilor formației:</strong></p>
+      <ul class="inner-list">
+        <li>Repetiții bisăptămânale în studio privat.</li>
+        <li>Pagină web profesională și prezență online — mă ocup eu</li>
+        <li>Caut contracte cu restaurante și ocazii aniversare</li>
+        <li>Promovare pe rețelele sociale</li>
+        <li>Colaborare bazată pe seriozitate și respect reciproc</li>
+      </ul>
+
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact-panel fade-in">
+    <p class="contact-label">Contact direct</p>
+    <a class="phone-link" href="tel:07706648004">0770 664 8004</a>
+    <p class="phone-hint">Apasă pentru a suna direct</p>
+    <div>
+      <a class="wa-link" href="https://wa.me/407706648004" target="_blank">💬 &nbsp;WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>✦ &nbsp; TARAF — Muzică Populară Românească &nbsp; ✦</p>
+    <p>Zona NN5 &nbsp;·&nbsp; 0770 664 8004</p>
+  </footer>
+
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/407706648004" target="_blank" aria-label="WhatsApp">💬</a>
+
+<script>
+  // Fade-in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
